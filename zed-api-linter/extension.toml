@@ -1,0 +1,7 @@
+id = "com.danielpereira.google-api-linter"
+name = "Google API Linter"
+version = "0.0.1"
+author = "Daniel Pereira"
+description = "A Zed extension to lint Protobuf files using the Google API Linter."
+repository = "https://github.com/your-username/zed-api-linter"
+schema_version = 1
